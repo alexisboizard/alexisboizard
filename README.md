@@ -59,9 +59,3 @@ Older ones: [BeerRate](https://github.com/alexisboizard/beer-rate) (my first Flu
 ![Windows](https://img.shields.io/badge/Windows-e31e3e?style=for-the-badge)
 ![macOS](https://img.shields.io/badge/macOS-e31e3e?style=for-the-badge&logo=macos&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-e31e3e?style=for-the-badge&logo=raspberrypi&logoColor=white)
-
-## Alexis-Boizard-GitHub: ~ $ cat ./stats
-
-![Profile Stats](https://github-readme-stats.vercel.app/api?username=alexisboizard&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alexisboizard&layout=compact)
