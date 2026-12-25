@@ -1,61 +1,93 @@
-# Alexis Boizard's GitHub profile #
+<img src="assets/banner.svg" alt="Alexis Boizard" width="100%">
 
-## Alexis-Boizard-GitHub: ~ $ whoami
+### French developer, into cybersecurity. I build web and mobile apps, and tools you can host yourself.
 
-I'm Alexis, a French developer passionate about cybersecurity and programming. I build web and mobile apps, and self-hosted tools.
+## `~ $ ls ./projects`
 
-## Alexis-Boizard-GitHub: ~ $ ls ./projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/FR-DigitalCore/socialnetworkkit"><img src="assets/social-network-kit.svg" alt="Social Network Kit" width="100%"></a>
+<p>Manage Instagram, Facebook and TikTok from one self-hosted dashboard, or by talking to an AI assistant.</p>
+<p><sub>TypeScript, Node.js, Docker</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/FR-DigitalCore/digitalcore3d"><img src="assets/digitalcore-3d.svg" alt="DigitalCore 3D" width="100%"></a>
+<p>Website and online quotes for a local 3D printing service.</p>
+<p><sub>Next.js, PostgreSQL, Prisma</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/alexisboizard/cyberfit"><img src="assets/cyberfit.svg" alt="CyberFit" width="100%"></a>
+<p>A mobile app that turns cybersecurity into a daily habit, with challenges, quizzes and a score.</p>
+<p><sub>Flutter</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/alexisboizard/ansible-gui"><img src="assets/ansible-gui.svg" alt="Ansible GUI" width="100%"></a>
+<p>Write, schedule and run Ansible playbooks from the browser.</p>
+<p><sub>Python, Flask, Docker</sub></p>
+</td>
+</tr>
+</table>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Social Network Kit](https://github.com/FR-DigitalCore/socialnetworkkit) | Open source, self-hosted platform to manage Instagram, Facebook and TikTok, from a dashboard or any MCP-compatible assistant | TypeScript, Node.js, Docker |
-| [DigitalCore 3D](https://github.com/FR-DigitalCore/digitalcore3d) | Website and online quotes for a local 3D printing service | Next.js, PostgreSQL, Prisma |
-| [CyberFit](https://github.com/alexisboizard/cyberfit) | Gamified mobile app that turns cybersecurity into a daily habit | Flutter |
-| [Ansible GUI](https://github.com/alexisboizard/ansible-gui) | Self-contained web interface for Ansible automation | Python, Flask, Docker |
+Earlier work: [BeerRate](https://github.com/alexisboizard/beer-rate), my first Flutter app, [SimpleOS](https://github.com/alexisboizard/SimpleOS) and [Boursewatcher](https://github.com/alexisboizard/Boursewatcher).
 
-Older ones: [BeerRate](https://github.com/alexisboizard/beer-rate) (my first Flutter app), [SimpleOS](https://github.com/alexisboizard/SimpleOS), [Boursewatcher](https://github.com/alexisboizard/Boursewatcher) (archived)
+## `~ $ ls ./stack`
 
-## Alexis-Boizard-GitHub: ~ $ ls ./languages
-
-### Applications
-![Flutter](https://img.shields.io/badge/Flutter-e31e3e?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-e31e3e?style=for-the-badge&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-e31e3e?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-e31e3e?style=for-the-badge&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-e31e3e?style=for-the-badge&logo=android&logoColor=white)
-
-### Web
-![TypeScript](https://img.shields.io/badge/TypeScript-e31e3e?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-e31e3e?style=for-the-badge&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-e31e3e?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-e31e3e?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-e31e3e?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-e31e3e?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-e31e3e?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-e31e3e?style=for-the-badge&logo=css&logoColor=white)
-
-### Backend & automation
-![Python](https://img.shields.io/badge/Python-e31e3e?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-e31e3e?style=for-the-badge&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-e31e3e?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-e31e3e?style=for-the-badge&logo=prisma&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-e31e3e?style=for-the-badge&logo=ansible&logoColor=white)
-
-### Other languages
-![C](https://img.shields.io/badge/C-e31e3e?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-e31e3e?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-e31e3e?style=for-the-badge)
-![RPGLE](https://img.shields.io/badge/RPGLE-e31e3e?style=for-the-badge)
-
-### Tools
-![Docker](https://img.shields.io/badge/Docker-e31e3e?style=for-the-badge&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-e31e3e?style=for-the-badge&logo=figma&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-e31e3e?style=for-the-badge&logo=unity&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-e31e3e?style=for-the-badge&logo=notion&logoColor=white)
-
-## Alexis-Boizard-GitHub: ~ $ ls ./os-list
-
-![Linux](https://img.shields.io/badge/Linux-e31e3e?style=for-the-badge&logo=linux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-e31e3e?style=for-the-badge)
-![macOS](https://img.shields.io/badge/macOS-e31e3e?style=for-the-badge&logo=macos&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-e31e3e?style=for-the-badge&logo=raspberrypi&logoColor=white)
+<table>
+<tr>
+<td><b>Mobile</b></td>
+<td><img src="assets/icons/flutter.svg" alt="" title="Flutter" width="32" height="32">
+<img src="assets/icons/dart.svg" alt="" title="Dart" width="32" height="32">
+<img src="assets/icons/kotlin.svg" alt="" title="Kotlin" width="32" height="32">
+<img src="assets/icons/openjdk.svg" alt="" title="Java" width="32" height="32">
+<img src="assets/icons/android.svg" alt="" title="Android" width="32" height="32"><br>
+<sub>Flutter, Dart, Kotlin, Java, Android</sub></td>
+</tr>
+<tr>
+<td><b>Web</b></td>
+<td><img src="assets/icons/typescript.svg" alt="" title="TypeScript" width="32" height="32">
+<img src="assets/icons/javascript.svg" alt="" title="JavaScript" width="32" height="32">
+<img src="assets/icons/nodedotjs.svg" alt="" title="Node.js" width="32" height="32">
+<img src="assets/icons/react.svg" alt="" title="React" width="32" height="32">
+<img src="assets/icons/nextdotjs.svg" alt="" title="Next.js" width="32" height="32">
+<img src="assets/icons/tailwindcss.svg" alt="" title="Tailwind CSS" width="32" height="32">
+<img src="assets/icons/html5.svg" alt="" title="HTML" width="32" height="32">
+<img src="assets/icons/css.svg" alt="" title="CSS" width="32" height="32"><br>
+<sub>TypeScript, JavaScript, Node.js, React, Next.js, Tailwind CSS, HTML, CSS</sub></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="assets/icons/python.svg" alt="" title="Python" width="32" height="32">
+<img src="assets/icons/flask.svg" alt="" title="Flask" width="32" height="32">
+<img src="assets/icons/postgresql.svg" alt="" title="PostgreSQL" width="32" height="32">
+<img src="assets/icons/prisma.svg" alt="" title="Prisma" width="32" height="32">
+<img src="assets/icons/ansible.svg" alt="" title="Ansible" width="32" height="32">
+<img src="assets/icons/docker.svg" alt="" title="Docker" width="32" height="32"><br>
+<sub>Python, Flask, PostgreSQL, Prisma, Ansible, Docker</sub></td>
+</tr>
+<tr>
+<td><b>Low level</b></td>
+<td><img src="assets/icons/c.svg" alt="" title="C" width="32" height="32">
+<img src="assets/icons/cplusplus.svg" alt="" title="C++" width="32" height="32">
+<img src="assets/icons/assembly.svg" alt="" title="Assembly" width="32" height="32">
+<img src="assets/icons/rpgle.svg" alt="" title="RPGLE" width="32" height="32"><br>
+<sub>C, C++, Assembly, RPGLE</sub></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="assets/icons/figma.svg" alt="" title="Figma" width="32" height="32">
+<img src="assets/icons/unity.svg" alt="" title="Unity" width="32" height="32">
+<img src="assets/icons/notion.svg" alt="" title="Notion" width="32" height="32"><br>
+<sub>Figma, Unity, Notion</sub></td>
+</tr>
+<tr>
+<td><b>Systems</b></td>
+<td><img src="assets/icons/linux.svg" alt="" title="Linux" width="32" height="32">
+<img src="assets/icons/windows.svg" alt="" title="Windows" width="32" height="32">
+<img src="assets/icons/apple.svg" alt="" title="macOS" width="32" height="32">
+<img src="assets/icons/raspberrypi.svg" alt="" title="Raspberry Pi" width="32" height="32"><br>
+<sub>Linux, Windows, macOS, Raspberry Pi</sub></td>
+</tr>
+</table>
